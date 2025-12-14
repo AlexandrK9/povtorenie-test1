@@ -10,6 +10,9 @@ public class Main {
         String text = "До свиданья, друг мой, до свиданья";
         String text = "До свиданья, друг мой, до свиданья";
         String text = "До свиданья, друг мой, до свиданья";
+        String text = "До свиданья, друг мой, до свиданья";
+        String text = "До свиданья, друг мой, до свиданья";
+        String text = "До свиданья, друг мой, до свиданья";
         Pattern pattern = Pattern.compile(stringTest);
         Matcher matcher = pattern.matcher(text);
 
